@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Bliss — Visual Logic & Puzzle App by FireflyLabz</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Fredoka + Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .font-display {
+            font-family: 'Fredoka', sans-serif;
+        }
+        .btn-arcade {
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .btn-arcade:hover {
+            transform: translateY(-2px);
+        }
+        .btn-arcade:active {
+            transform: translateY(0) scale(0.98);
+        }
+        .feature-card {
+            transition: all 0.25s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.08);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-600 selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-indigo-600 flex items-center justify-center text-white text-2xl shadow-lg shadow-indigo-600/30">
+                    🧠
+                </div>
+                <div>
+                    <span class="font-display font-bold text-2xl text-slate-950 tracking-wide">Brain Bliss</span>
+                    <span class="block text-[11px] font-bold text-indigo-600 uppercase tracking-widest">by FireflyLabz</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 font-semibold text-sm text-slate-600">
+                <a href="#overview" class="hover:text-indigo-600 transition">Overview</a>
+                <a href="#features" class="hover:text-indigo-600 transition">Key Features</a>
+                <a href="#category" class="hover:text-indigo-600 transition">Category</a>
+                <a href="#apps" class="hover:text-indigo-600 transition">FireflyLabz Apps</a>
+                <a href="#privacy" class="hover:text-indigo-600 transition">Privacy & Policy</a>
+                <a href="#contact" class="hover:text-indigo-600 transition">Contact Us</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="btn-arcade bg-indigo-600 hover:bg-indigo-700 text-white font-display font-bold text-sm px-5 py-3 rounded-2xl shadow-lg shadow-indigo-600/25 flex items-center gap-2">
+                    <span>Google Play</span>
+                    <span>▶</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-indigo-900 via-indigo-800 to-indigo-950 text-white py-24 lg:py-32">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-indigo-200 text-xs font-bold uppercase tracking-widest">
+                        <span>✨ Version 1.0.0 Now Live</span>
+                    </div>
+                    <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-7xl tracking-tight leading-none">
+                        Test Your Mind, <br><span class="text-emerald-400">Master Your Focus.</span>
+                    </h1>
+                    <p class="text-indigo-100 text-lg sm:text-xl font-medium max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Brain Bliss is an engaging visual logic, optical illusions, and spatial mind puzzle app designed to test, train, and sharpen your cognitive skills through bite-sized interactive flashcard challenges.
+                    </p>
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="btn-arcade bg-emerald-500 hover:bg-emerald-600 text-white font-display font-bold text-base px-8 py-4 rounded-2xl shadow-xl shadow-emerald-500/30 flex items-center gap-3">
+                            <span class="text-xl">📥</span>
+                            <span>Download on Play Store</span>
+                        </a>
+                        <a href="#features" class="btn-arcade bg-white/10 hover:bg-white/20 text-white font-display font-bold text-base px-8 py-4 rounded-2xl backdrop-blur-md transition">
+                            Explore Features
+                        </a>
+                    </div>
+                    <div class="pt-6 flex items-center justify-center lg:justify-start gap-8 text-indigo-200 text-xs font-bold uppercase tracking-wider">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                            92+ Puzzles
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                            23 Categories
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                            All Ages
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-[320px] bg-slate-900 rounded-[2.55rem] p-4 shadow-2xl border-4 border-indigo-500/30">
+                        <div class="bg-indigo-600 rounded-[2rem] p-6 text-white text-center space-y-4">
+                            <div class="w-20 h-20 bg-white/20 rounded-3xl mx-auto flex items-center justify-center text-4xl shadow-inner">
+                                🧠
+                            </div>
+                            <h3 class="font-display font-bold text-2xl">Brain Bliss</h3>
+                            <p class="text-xs text-indigo-100 font-medium">Visual Logic & Optical Illusions</p>
+                            <div class="bg-indigo-900/50 rounded-2xl p-4 text-left space-y-2">
+                                <div class="flex justify-between text-xs font-bold">
+                                    <span>Rank: Logic Apprentice</span>
+                                    <span>Level 14</span>
+                                </div>
+                                <div class="w-full bg-white/20 h-2 rounded-full overflow-hidden">
+                                    <div class="bg-emerald-400 h-full w-3/4 rounded-full"></div>
+                                </div>
+                            </div>
+                            <div class="bg-white text-indigo-950 font-display font-bold py-3 rounded-xl text-sm shadow-md">
+                                Play Next Card ▶
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Overview Section -->
+    <section id="overview" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">App Overview</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900">Designed to Stimulate Your Cognitive Agility</h2>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                    Brain Bliss transforms complex visual logic, optical illusions, and spatial reasoning into delightful, interactive flashcards. Whether you have 2 minutes or 20 minutes, train your brain with puzzles crafted to challenge perception, focus, and critical thinking.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card bg-slate-50 rounded-3xl p-8 border border-slate-100 space-y-4">
+                    <div class="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center text-2xl font-bold">
+                        🧩
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900">Interactive Flashcards</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Bite-sized, high-engagement puzzle cards featuring live optical illusions, geometric rotations, and pattern deduction.
+                    </p>
+                </div>
+                <div class="feature-card bg-slate-50 rounded-3xl p-8 border border-slate-100 space-y-4">
+                    <div class="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-2xl font-bold">
+                        🏆
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900">Progressive Ranks</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Advance from Novice Thinker to Master Mind as you solve puzzles, maintain daily streaks, and conquer milestones.
+                    </p>
+                </div>
+                <div class="feature-card bg-slate-50 rounded-3xl p-8 border border-slate-100 space-y-4">
+                    <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center text-2xl font-bold">
+                        ✨
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900">Tactile & Immersive</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Smooth animations, arcade-style feedback, and crisp sound effects make brain training feel like an exciting game.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features & Highlights Section -->
+    <section id="features" class="py-20 bg-slate-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">Key Highlights</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900">Packed with Features to Keep You Hooked</h2>
+                <p class="text-slate-600 text-base">Explore what makes Brain Bliss the ultimate daily mental workout companion.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 space-y-3">
+                    <span class="text-2xl">🌀</span>
+                    <h4 class="font-display font-bold text-lg text-slate-900">Optical Illusions</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Challenge your eyes and brain with paradoxes, hidden patterns, and visual trickery.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 space-y-3">
+                    <span class="text-2xl">📊</span>
+                    <h4 class="font-display font-bold text-lg text-slate-900">23 Categories</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">From spatial rotation to color theory and symmetry, enjoy a diverse range of logic topics.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 space-y-3">
+                    <span class="text-2xl">🔥</span>
+                    <h4 class="font-display font-bold text-lg text-slate-900">Streak Tracking</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Build daily habits with streak counters, coin rewards, and bonus unlockable hints.</p>
+                </div>
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 space-y-3">
+                    <span class="text-2xl">⚡</span>
+                    <h4 class="font-display font-bold text-lg text-slate-900">Offline Ready</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Play anytime, anywhere without requiring an active internet connection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Category Section -->
+    <section id="category" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-indigo-600 to-indigo-800 rounded-[2.5rem] p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="space-y-4 max-w-xl">
+                    <span class="text-xs font-bold uppercase tracking-widest bg-white/20 px-3 py-1 rounded-full">App Category</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl">Educational, Puzzle & Brain Training</h2>
+                    <p class="text-indigo-100 text-sm sm:text-base leading-relaxed">
+                        Brain Bliss is officially categorized under <strong>Puzzle, Education, and Casual Brain Training</strong> on the Google Play Store. It is crafted for students, professionals, and puzzle enthusiasts of all ages looking to enhance cognitive agility and mental focus.
+                    </p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-3xl border border-white/20 text-center space-y-3 min-w-[240px]">
+                    <div class="text-4xl">🎯</div>
+                    <h4 class="font-display font-bold text-lg">Rated for Everyone</h4>
+                    <p class="text-xs text-indigo-200">Safe, wholesome, and family-friendly cognitive training.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FireflyLabz Play Store Apps Showcase -->
+    <section id="apps" class="py-20 bg-slate-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">Developer Showcase</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900">More Apps by FireflyLabz</h2>
+                <p class="text-slate-600 text-base">Discover our complete portfolio of engaging mobile applications designed to enrich, entertain, and educate.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- App 1 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="w-16 h-16 bg-indigo-600 text-white rounded-2xl flex items-center justify-center text-3xl shadow-md">
+                            🧠
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Brain Bliss</h3>
+                        <p class="text-xs font-bold text-indigo-600 uppercase tracking-wide">Puzzle & Brain Training</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Visual logic, optical illusions, and spatial mind puzzle app with 92+ challenges across 23 categories.
+                        </p>
+                    </div>
+                    <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="btn-arcade bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-800 font-display font-bold text-xs py-3 px-4 rounded-2xl text-center transition">
+                        View on Play Store →
+                    </a>
+                </div>
+
+                <!-- App 2 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="w-16 h-16 bg-emerald-500 text-white rounded-2xl flex items-center justify-center text-3xl shadow-md">
+                            🚀
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Galaxy Math Pro</h3>
+                        <p class="text-xs font-bold text-emerald-600 uppercase tracking-wide">Educational & Arithmetic</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Fast-paced mental math adventures and cosmic calculation quests designed to sharpen numerical fluency.
+                        </p>
+                    </div>
+                    <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="btn-arcade bg-slate-100 hover:bg-emerald-500 hover:text-white text-slate-800 font-display font-bold text-xs py-3 px-4 rounded-2xl text-center transition">
+                        View on Play Store →
+                    </a>
+                </div>
+
+                <!-- App 3 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200/60 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="w-16 h-16 bg-amber-500 text-white rounded-2xl flex items-center justify-center text-3xl shadow-md">
+                            💡
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Focus Flow Puzzles</h3>
+                        <p class="text-xs font-bold text-amber-600 uppercase tracking-wide">Casual & Mind Relaxation</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Calming ambient logic connections and stress-free mindfulness puzzles for daily relaxation.
+                        </p>
+                    </div>
+                    <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="btn-arcade bg-slate-100 hover:bg-amber-500 hover:text-white text-slate-800 font-display font-bold text-xs py-3 px-4 rounded-2xl text-center transition">
+                        View on Play Store →
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-600 font-display font-bold text-sm hover:underline">
+                    <span>Explore all FireflyLabz apps on Google Play</span>
+                    <span>→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disclaimers & Data Privacy & Policy Section -->
+    <section id="privacy" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div class="text-center space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">Legal & Privacy</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900">Disclaimers & Data Privacy Policy</h2>
+                <p class="text-slate-600 text-sm">Last updated: December 1, 2026</p>
+            </div>
+
+            <div class="space-y-8 text-slate-700 text-sm leading-relaxed">
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/60 space-y-3">
+                    <h3 class="font-display font-bold text-lg text-slate-900">1. Data Privacy Commitment</h3>
+                    <p>
+                        FireflyLabz ("we", "our", or "us") respects your privacy. Brain Bliss is designed with user privacy as a foundational priority. We do not collect, store, or share personal identifiable information (PII) from our users. Game progress, scores, and streak data are stored locally on your device.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/60 space-y-3">
+                    <h3 class="font-display font-bold text-lg text-slate-900">2. Advertising & Simulated Rewards</h3>
+                    <p>
+                        Brain Bliss may include optional simulated sponsor ad features allowing players to earn in-game coins or hints. Any third-party advertising SDKs integrated comply with Google Play Families Policy and COPPA guidelines, ensuring a safe experience for all age groups.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/60 space-y-3">
+                    <h3 class="font-display font-bold text-lg text-slate-900">3. General Disclaimer</h3>
+                    <p>
+                        Brain Bliss is intended for educational, entertainment, and cognitive training purposes. While our puzzles are crafted to stimulate mental agility and visual logic, the app does not constitute professional medical, psychological, or cognitive therapy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us & About Developer Section -->
+    <section id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full">Get in Touch</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl">About Developer & Contact</h2>
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        FireflyLabz is an independent mobile app studio dedicated to creating high-quality, engaging, and educational puzzle experiences. Have questions, feedback, or support inquiries? We would love to hear from you!
+                    </p>
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-center gap-4 bg-slate-800/80 p-4 rounded-2xl border border-slate-700">
+                            <div class="w-12 h-12 bg-indigo-600/30 text-indigo-400 rounded-xl flex items-center justify-center text-xl">
+                                ✉️
+                            </div>
+                            <div>
+                                <span class="block text-xs font-bold text-slate-400 uppercase tracking-wide">Support Email</span>
+                                <a href="mailto:fireflylabz@gmail.com" class="font-display font-bold text-white hover:text-emerald-400 text-base sm:text-lg transition">
+                                    fireflylabz@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 bg-slate-800/80 p-4 rounded-2xl border border-slate-700">
+                            <div class="w-12 h-12 bg-emerald-600/30 text-emerald-400 rounded-xl flex items-center justify-center text-xl">
+                                🏪
+                            </div>
+                            <div>
+                                <span class="block text-xs font-bold text-slate-400 uppercase tracking-wide">Google Play Developer</span>
+                                <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="font-display font-bold text-white hover:text-emerald-400 text-base sm:text-lg transition">
+                                    FireflyLabz Store Profile →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-indigo-600 rounded-[2.5rem] p-8 sm:p-12 text-center space-y-6 shadow-2xl relative overflow-hidden">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                    <div class="relative z-10 space-y-4">
+                        <div class="w-20 h-20 bg-white/20 rounded-3xl mx-auto flex items-center justify-center text-4xl shadow-inner">
+                            ✨
+                        </div>
+                        <h3 class="font-display font-bold text-3xl text-white">Ready to Train Your Brain?</h3>
+                        <p class="text-indigo-100 text-sm max-w-sm mx-auto">
+                            Download Brain Bliss today and join thousands of players sharpening their visual logic skills.
+                        </p>
+                        <div class="pt-4">
+                            <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="btn-arcade bg-white text-indigo-950 font-display font-bold text-base px-8 py-4 rounded-2xl shadow-xl inline-block hover:bg-slate-100 transition">
+                                Download on Google Play ▶
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-indigo-600 flex items-center justify-center text-white text-xl">
+                    🧠
+                </div>
+                <span class="font-display font-bold text-white text-lg">Brain Bliss</span>
+            </div>
+            <p class="text-xs text-slate-500">
+                © 2026 FireflyLabz. All rights reserved. Designed for cognitive excellence.
+            </p>
+            <div class="flex items-center gap-6 text-xs font-semibold">
+                <a href="#privacy" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+                <a href="https://play.google.com/store/apps/developer?id=Fireflylabz" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Google Play</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
